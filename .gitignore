@@ -1,0 +1,10 @@
+bin/
+obj/
+build/
+*.exe
+*.o
+*.bin*
+*.bak
+*.layout
+*.depend
+ollama_req.json
