@@ -2,6 +2,8 @@
 #include "ai_module.h"
 
 /* Cleans text so quotes/newlines do not break the JSON sent to Ollama */
+
+
 static void sanitizeJson(const char *src, char *dst, size_t maxLen) {
     size_t j = 0;
     for (size_t i = 0; src[i] != '\0' && j + 2 < maxLen; i++) {
