@@ -27,7 +27,7 @@ void stationMenu(void) {
             continue;
         }
         if (!r->active) {
-            printf("  [DENIED] %s is SUSPENDED by Government.\n", r->code);
+            printf("  [DENIED] %s is SUSPENDED by Goverment.\n", r->code);
             pauseScreen();
             continue;
         }
